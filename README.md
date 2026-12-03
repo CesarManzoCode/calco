@@ -10,6 +10,14 @@ Su exactitud se demuestra con comparaciones externas: el propio CPU como orácul
 - Cómo funciona el JIT: [`vault/JIT.md`](vault/JIT.md).
 - Cambios: [`CHANGELOG.md`](CHANGELOG.md).
 
+<p align="center"><img src=".github/media/calco-tiempos.webp" alt="Tiempo relativo a nativo, mediana de 5 en un núcleo, para sqlite, lua, tcc, gzip y sha512-sse: qemu-x86_64 contra calco." width="100%"></p>
+
+<sub>Tiempo contra nativo y contra <code>qemu-x86_64</code>, de <code>build/bench/results.json</code> · Imagen del <a href="https://cesarmanzo-portafolio.vercel.app/projects/calco">portafolio</a>.</sub>
+
+<p align="center"><img src=".github/media/calco-flujo.webp" alt="El ciclo del JIT: buscar el bloque en la caché de código, traducir si falta, entrar al trampolín, motivo de salida y encadenar el siguiente bloque." width="100%"></p>
+
+<sub>El ciclo del JIT, como lo documenta este repositorio · Imagen del <a href="https://cesarmanzo-portafolio.vercel.app/projects/calco">portafolio</a>.</sub>
+
 ## Requisitos
 
 Linux x86-64 sin root, Rust estable, gcc, binutils y Python 3. Las versiones con las que se mide están en `vault/RESEARCH.md`. Los programas de terceros se descargan con versión y hash fijados en `build/` (fuera de git).
